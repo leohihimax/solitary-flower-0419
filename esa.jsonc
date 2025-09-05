@@ -1,0 +1,6 @@
+{
+  "name": "nextjs-template",
+  "assets": {
+    "directory": "./out"
+  }
+}
